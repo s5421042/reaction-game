@@ -1,0 +1,78 @@
+:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { margin: 0; background: #0b0f17; color: #e8eefc; }
+code { background: rgba(255,255,255,0.08); padding: 0.1rem 0.3rem; border-radius: 6px; }
+
+.app { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.header h1 { margin: 0 0 6px; }
+.sub { margin: 0; color: rgba(232,238,252,0.75); }
+
+.grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+
+.card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 14px;
+  padding: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.row { display: flex; gap: 10px; align-items: center; }
+.rowBetween { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.label { width: 160px; color: rgba(232,238,252,0.8); }
+.input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.16);
+  background: rgba(0,0,0,0.25);
+  color: #e8eefc;
+}
+
+.hint { margin-top: 10px; color: rgba(232,238,252,0.75); }
+.phase { margin: 0; color: rgba(232,238,252,0.75); }
+.msg { font-size: 1.15rem; margin: 10px 0 14px; }
+
+.bigButton {
+  width: 100%;
+  font-size: 1.4rem;
+  font-weight: 800;
+  padding: 18px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.20);
+  background: rgba(46, 160, 255, 0.22);
+  color: #e8eefc;
+  cursor: pointer;
+}
+.bigButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ghost {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.16);
+  background: rgba(0,0,0,0.20);
+  color: #e8eefc;
+  cursor: pointer;
+}
+
+.miniRow { margin-top: 10px; display: flex; justify-content: flex-end; }
+
+.history { margin-top: 14px; }
+.muted { color: rgba(232,238,252,0.70); }
+.warn { color: #ffcc66; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.statBox { padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); background: rgba(0,0,0,0.18); }
+.statLabel { color: rgba(232,238,252,0.70); font-size: 0.9rem; }
+.statValue { font-size: 1.25rem; font-weight: 800; }
+
+.table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.table th, .table td { border-bottom: 1px solid rgba(255,255,255,0.12); padding: 8px; text-align: left; }
+.footer { margin-top: 14px; color: rgba(232,238,252,0.60); }
+
+.list { margin: 8px 0 0; padding-left: 18px; }
+.list li { margin: 6px 0; color: rgba(232,238,252,0.85); }
+.list b { color: rgba(232,238,252,0.95); }
