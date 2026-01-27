@@ -76,3 +76,18 @@ code { background: rgba(255,255,255,0.08); padding: 0.1rem 0.3rem; border-radius
 .list { margin: 8px 0 0; padding-left: 18px; }
 .list li { margin: 6px 0; color: rgba(232,238,252,0.85); }
 .list b { color: rgba(232,238,252,0.95); }
+
+.miniBtn {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: rgba(232,238,252,0.9);
+  cursor: pointer;
+}
+.gameMsg { margin: 10px 0; font-size: 1.05rem; }
+.gameActions { display: flex; gap: 10px; align-items: center; margin: 12px 0; }
+.primaryBtn { width: 100%; padding: 18px; border-radius: 12px; font-size: 1.2rem; font-weight: 800; }
+.ghostBtn { padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: rgba(232,238,252,0.9); cursor: pointer; }
+.historyBox { margin-top: 10px; }
